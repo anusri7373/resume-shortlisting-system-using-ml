@@ -1,0 +1,47 @@
+═══════════════════════════════════════════════════════════════
+    QUICK START GUIDE - Resume Shortlisting Application
+═══════════════════════════════════════════════════════════════
+
+📋 FIRST TIME SETUP (Only need to do this once):
+───────────────────────────────────────────────────────────────
+1. Double-click: SETUP.bat
+   (This installs all required dependencies)
+
+🚀 RUNNING THE APPLICATION:
+───────────────────────────────────────────────────────────────
+Option 1 - EASIEST:
+   Double-click: START_SERVER.bat
+   Then open browser to: http://localhost:3000
+
+Option 2 - MANUAL:
+   
+   TERMINAL 1 (Backend):
+   ─────────────────────
+   1. Open Command Prompt
+   2. Type: cd C:\Resume_shortliste-main
+   3. Type: python app.py
+   4. Wait for: "Running on http://127.0.0.1:5000"
+   
+   TERMINAL 2 (Frontend):
+   ──────────────────────
+   1. Open NEW Command Prompt
+   2. Type: cd C:\Resume_shortliste-main\frontend
+   3. Type: npm start
+   4. Wait for browser to open automatically
+   5. Or manually go to: http://localhost:3000
+
+⚠️ IMPORTANT:
+───────────────────────────────────────────────────────────────
+- Keep BOTH terminal windows OPEN while using the app
+- Backend must run on port 5000
+- Frontend must run on port 3000
+- Always access the app via: http://localhost:3000
+
+🔧 TROUBLESHOOTING:
+───────────────────────────────────────────────────────────────
+- Port in use? Close other applications using ports 3000 or 5000
+- Connection refused? Make sure BOTH servers are running
+- See detailed troubleshooting in: README_RUN_INSTRUCTIONS.md
+
+═══════════════════════════════════════════════════════════════
+
